@@ -1,124 +1,527 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Iman Irajian | Research Portfolio</title>
-<meta name="description" content="Research portfolio of Iman Irajian for the TU Delft PhD position Multi-Agent Systems for Human-Building Coordination (job ID 4169).">
-<style>
-  :root { --fg:#1b1f24; --muted:#59636e; --line:#d0d7de; --bg:#ffffff; --accent:#0b5cad; --head:#f3f5f7; }
-  @media (prefers-color-scheme: dark) {
-    :root { --fg:#e6edf3; --muted:#9aa4af; --line:#30363d; --bg:#0d1117; --accent:#6cb6ff; --head:#161b22; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
-  main { max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
-  h1 { font-size: 1.7rem; margin: 0 0 4px; }
-  h2 { font-size: 1.25rem; margin: 34px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
-  p { margin: 8px 0; }
-  a { color: var(--accent); }
-  .sub { color: var(--muted); margin: 0 0 6px; }
-  .links a { margin-right: 14px; }
-  dl { display: grid; grid-template-columns: 11rem 1fr; gap: 6px 14px; margin: 8px 0; }
-  dt { font-weight: 600; }
-  dd { margin: 0; }
-  .tablewrap { overflow-x: auto; }
-  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .95rem; }
-  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
-  th { background: var(--head); }
-  td:first-child { font-weight: 600; width: 24%; }
-  .note { color: var(--muted); font-size: .9rem; }
-  @media (max-width: 640px) { dl { grid-template-columns: 1fr; } }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iman Irajian – Senior AI Engineer &amp; Software Architect</title>
+  <meta name="description" content="Senior AI Engineer and Software Architect with 10+ years building distributed systems, cloud-native platforms and production AI. Architect of banking platforms serving 80M+ customers.">
+  <meta name="author" content="Iman Irajian">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://imanirajian.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iman Irajian – Senior AI Engineer &amp; Software Architect">
+  <meta property="og:description" content="Distributed systems, cloud-native platforms and production AI. Banking platforms for 80M+ customers, enterprise RAG, machine learning.">
+  <meta property="og:url" content="https://imanirajian.github.io/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1020'/%3E%3Cpath d='M6 36h10l5-14 7 28 6-36 6 22h18' fill='none' stroke='%238fa8ff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Iman Irajian",
+      "url": "https://imanirajian.github.io/",
+      "jobTitle": "Senior AI Engineer and Software Architect",
+      "worksFor": { "@type": "Organization", "name": "Informatics Services Corporation (ISC)" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Tehran" },
+        { "@type": "CollegeOrUniversity", "name": "Shahid Rajaee Teacher Training University" }
+      ],
+      "email": "mailto:iman.irajian@gmail.com",
+      "sameAs": ["https://github.com/imanirajian", "https://linkedin.com/in/imanirajian"],
+      "knowsAbout": ["Distributed systems", "Software architecture", "Machine learning", "Retrieval-augmented generation", "Spring Boot", "Kubernetes"]
+    }
+  </script>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --bg-deep: #070a15;
+      --surface: #121a2e;
+      --line: #22304d;
+      --text: #e8ecf6;
+      --muted: #93a0bc;
+      --accent: #8fa8ff;
+      --accent-soft: rgba(143, 168, 255, .14);
+      --signal: #ffb86b;
+      --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+      --body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+      color-scheme: dark;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--body);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    body::before {
+      content: "";
+      position: fixed; inset: 0 0 auto 0; height: 80vh; z-index: -1;
+      background: radial-gradient(60% 60% at 85% 0%, rgba(143,168,255,.16), transparent 70%);
+      pointer-events: none;
+    }
+    a { color: inherit; text-decoration-color: rgba(143,168,255,.5); text-underline-offset: .2em; }
+    a:hover { color: var(--accent); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+    .skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--bg-deep); padding: .6rem 1rem; z-index: 100; }
+    .skip:focus { left: 1rem; top: 1rem; }
+    .wrap { width: min(1120px, 100% - 3rem); margin-inline: auto; }
+
+    /* Header */
+    .bar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11,16,32,.82);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar .wrap { display: flex; align-items: center; justify-content: space-between; height: 3.5rem; }
+    .brand { font-family: var(--display); font-weight: 700; font-size: 1.05rem; text-decoration: none; letter-spacing: -.01em; }
+    .bar nav { display: flex; gap: 1.6rem; font-size: .95rem; }
+    .bar nav a { text-decoration: none; color: var(--muted); }
+    .bar nav a:hover { color: var(--text); }
+    @media (max-width: 760px) { .bar nav a:nth-child(n+4) { display: none; } .bar nav { gap: 1.1rem; } }
+
+    /* Hero */
+    .hero { padding: clamp(3.5rem, 9vw, 7rem) 0 0; }
+    .hero h1 {
+      font-family: var(--display); font-weight: 700;
+      font-size: clamp(3.2rem, 9.5vw, 7.4rem);
+      line-height: .95; letter-spacing: -.035em;
+      margin: 0 0 1.6rem;
+    }
+    .hero .role { font-family: var(--display); font-weight: 500; font-size: clamp(1.15rem, 2.4vw, 1.6rem); color: var(--accent); margin: 0 0 1.4rem; letter-spacing: -.01em; }
+    .hero .lede { max-width: 40rem; color: #c6cee0; font-size: 1.15rem; margin: 0 0 2rem; }
+    .links { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 3.5rem; padding: 0; list-style: none; }
+    .btn {
+      display: inline-block; padding: .65rem 1.15rem; border-radius: 999px;
+      border: 1px solid var(--line); text-decoration: none; font-weight: 500; font-size: .98rem;
+      background: var(--surface);
+      transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: var(--accent); color: var(--text); background: #16213a; }
+    .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg-deep); }
+    .btn.primary:hover { background: #a6bbff; color: var(--bg-deep); }
+
+    .signal { position: relative; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: linear-gradient(var(--bg-deep), var(--bg)); }
+    .signal canvas {
+      display: block; width: 100%; height: clamp(190px, 26vw, 280px);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+    .signal-key { display: flex; flex-wrap: wrap; gap: .6rem 1.8rem; align-items: center; padding: .9rem 0 1.1rem; font-size: .9rem; color: var(--muted); }
+    .signal-key span { display: inline-flex; align-items: center; gap: .55rem; }
+    .signal-key i { display: inline-block; width: 1.5rem; height: 0; border-top: 2px solid var(--text); }
+    .signal-key i.re { border-top: 2px dashed var(--accent); }
+    .signal-key i.er { border-top: 6px solid rgba(255,184,107,.45); }
+    .signal-note { margin: 0; flex-basis: 100%; max-width: 46rem; }
+
+    /* Sections */
+    .sec { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 3rem; padding: 5rem 0; border-top: 1px solid var(--line); }
+    .sec:first-of-type { border-top: 0; }
+    .sec > h2 {
+      font-family: var(--display); font-weight: 700; font-size: 1.7rem; letter-spacing: -.02em; line-height: 1.1;
+      margin: 0; align-self: start; position: sticky; top: 5rem;
+    }
+    @media (max-width: 860px) {
+      .sec { grid-template-columns: 1fr; gap: 1.6rem; padding: 3.5rem 0; }
+      .sec > h2 { position: static; }
+    }
+    .measure { max-width: 42rem; }
+    .measure p { margin: 0 0 1rem; }
+
+    /* Impact */
+    .impact { display: grid; grid-template-columns: repeat(3, 1fr); margin: 0; padding: 0; list-style: none; border-left: 1px solid var(--line); }
+    .impact li { padding: 0 1.5rem 2.2rem; border-right: 1px solid var(--line); }
+    .impact li:nth-child(n+4) { padding-top: 2.2rem; border-top: 1px solid var(--line); padding-bottom: 0; }
+    .impact b { display: block; font-family: var(--display); font-weight: 700; font-size: clamp(2.2rem, 4.4vw, 3.3rem); letter-spacing: -.03em; line-height: 1; margin-bottom: .6rem; }
+    .impact span { display: block; color: var(--muted); font-size: .96rem; line-height: 1.5; }
+    @media (max-width: 760px) {
+      .impact { grid-template-columns: 1fr 1fr; }
+      .impact li:nth-child(n+3) { padding-top: 2.2rem; border-top: 1px solid var(--line); }
+      .impact li:nth-child(n+5) { padding-bottom: 0; }
+      .impact li:nth-child(3), .impact li:nth-child(4) { padding-bottom: 2.2rem; }
+    }
+    @media (max-width: 440px) { .impact { grid-template-columns: 1fr; } .impact li { padding-top: 1.8rem !important; padding-bottom: 1.8rem !important; border-top: 1px solid var(--line); } .impact li:first-child { border-top: 0; } }
+
+    /* Experience */
+    .job { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 2rem; padding-bottom: 3.5rem; }
+    .job:last-child { padding-bottom: 0; }
+    .job .when { color: var(--muted); font-size: .95rem; padding-top: .35rem; }
+    .job h3 { font-family: var(--display); font-size: 1.45rem; font-weight: 700; letter-spacing: -.015em; line-height: 1.2; margin: 0 0 .2rem; }
+    .job .org { color: var(--accent); margin: 0 0 1.4rem; font-weight: 500; }
+    .job .org a { text-decoration-color: rgba(143,168,255,.4); }
+    .job ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 1.4rem; }
+    .job li { padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .job li strong { display: block; font-weight: 600; margin-bottom: .2rem; }
+    .job li span { color: #b4bfd6; font-size: 1rem; }
+    @media (max-width: 640px) { .job { grid-template-columns: 1fr; gap: .4rem; } .job .when { padding: 0; } }
+
+    /* Skills */
+    .skills { margin: 0; display: grid; gap: 1.5rem; }
+    .skills > div { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 1rem; align-items: baseline; }
+    .skills dt { font-weight: 600; }
+    .skills dd { margin: 0; display: flex; flex-wrap: wrap; gap: .45rem; }
+    .skills dd span { padding: .18rem .7rem; border-radius: 999px; background: var(--accent-soft); border: 1px solid rgba(143,168,255,.22); font-size: .93rem; }
+    @media (max-width: 640px) { .skills > div { grid-template-columns: 1fr; gap: .5rem; } }
+
+    /* Projects */
+    .projects { list-style: none; margin: 0; padding: 0; }
+    .projects li { padding: 1.8rem 0; border-top: 1px solid var(--line); }
+    .projects li:first-child { padding-top: 0; border-top: 0; }
+    .projects li:last-child { padding-bottom: 0; }
+    .projects h3 { font-family: var(--display); font-size: 1.3rem; font-weight: 700; letter-spacing: -.015em; margin: 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; align-items: baseline; }
+    .projects h3 small { font-family: var(--body); font-weight: 400; font-size: .92rem; color: var(--muted); letter-spacing: 0; }
+    .projects .stack { color: var(--accent); font-size: .95rem; margin: .25rem 0 .6rem; }
+    .projects p { margin: 0; color: #b4bfd6; max-width: 44rem; }
+
+    /* Education / lists */
+    .entries { display: grid; gap: 2rem; margin: 0; padding: 0; list-style: none; }
+    .entries h3 { font-size: 1.1rem; font-weight: 600; margin: 0 0 .15rem; }
+    .entries .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem; color: var(--muted); font-size: .96rem; }
+    .entries p { margin: .25rem 0 0; color: #b4bfd6; }
+    .rank { color: var(--signal); font-weight: 500; }
+    .plain { margin: 0; padding: 0; list-style: none; display: grid; gap: 1.1rem; }
+    .plain li { padding-left: 1.1rem; border-left: 2px solid var(--line); }
+    .plain small { display: block; color: var(--muted); font-size: .92rem; }
+    .stacked { display: grid; gap: 3rem; }
+    .stacked h3 { font-family: var(--display); font-size: 1.15rem; margin: 0 0 1rem; letter-spacing: -.01em; }
+
+    /* Footer */
+    .contact { text-align: left; }
+    .contact h2 { font-family: var(--display); font-weight: 700; font-size: clamp(2.2rem, 5.5vw, 4rem); letter-spacing: -.03em; line-height: 1.02; margin: 0 0 1.5rem; max-width: 16ch; }
+    footer { border-top: 1px solid var(--line); padding: 5rem 0 3rem; background: var(--bg-deep); }
+    footer small { display: block; margin-top: 3.5rem; color: var(--muted); }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
 </head>
 <body>
-<main>
+<a class="skip" href="#main">Skip to content</a>
 
-<header>
-  <h1>Iman Irajian</h1>
-  <p class="sub">Research portfolio for the TU Delft PhD position Multi-Agent Systems for Human-Building Coordination (job ID 4169)</p>
-  <p class="links">
-    <a href="mailto:iman.irajian@gmail.com">iman.irajian@gmail.com</a>
-    <a href="https://github.com/imanirajian">GitHub</a>
-    <a href="https://linkedin.com/in/imanirajian">LinkedIn</a>
-  </p>
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top">Iman Irajian</a>
+    <nav aria-label="Sections">
+      <a href="#impact">Impact</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<section id="profile">
-  <h2>Profile</h2>
-  <dl>
-    <dt>Master's degree</dt><dd>Master of Science in Computer Engineering (Algorithms and Computation)</dd>
-    <dt>Discipline</dt><dd>Computer Engineering</dd>
-    <dt>University</dt><dd>University of Tehran, 2015 to 2018, ranked 1st in graduating class</dd>
-    <dt>Thesis</dt><dd>Deep Learning for Recommender Systems</dd>
-    <dt>Earliest start date</dt><dd>EDIT_BEFORE_PUBLISHING: write your earliest possible starting date here</dd>
-  </dl>
-</section>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <h1>Iman Irajian</h1>
+      <p class="role">Senior AI Engineer and Software Architect</p>
+      <p class="lede">I design distributed systems, cloud-native platforms and production AI. For ten years I have built banking software for 80M+ customers, and I now add machine learning and retrieval-augmented generation to the same platforms.</p>
+      <ul class="links">
+        <li><a class="btn primary" href="mailto:iman.irajian@gmail.com">Email me</a></li>
+        <li><a class="btn" href="https://github.com/imanirajian" rel="noopener">GitHub</a></li>
+        <li><a class="btn" href="https://linkedin.com/in/imanirajian" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="signal">
+      <canvas id="trace" role="img" aria-label="Animated ECG signal with a dashed autoencoder reconstruction. Occasional abnormal beats are highlighted where the reconstruction error is large."></canvas>
+    </div>
+    <div class="wrap">
+      <div class="signal-key">
+        <span><i></i>Input signal</span>
+        <span><i class="re"></i>Autoencoder reconstruction</span>
+        <span><i class="er"></i>Reconstruction error</span>
+        <p class="signal-note">An illustration of my ECG5000 project. An unsupervised autoencoder reconstructs normal beats well, so anomalies leave a large error.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="motivation">
-  <h2>Motivation</h2>
-  <p>I want to work on agents that can explain their reasoning to the people they serve. My background is in applied deep learning, LLM applications with agentic workflows, and production software engineering. My M.Sc. work on recommender systems has the same basic shape as the occupant-facing recommender in this project: learning preferences from data and proposing actions people can accept or question.</p>
-  <p>I have no prior built-environment experience. I see this PhD as the way to build it, working with the HBC partners on real buildings and living labs. I would bring engineering habits such as testing, reproducibility, and deployment discipline to support rigorous research.</p>
-</section>
+  <div class="wrap">
+    <section class="sec" id="about" aria-labelledby="h-about">
+      <h2 id="h-about">Summary</h2>
+      <div class="measure">
+        <p>Senior AI Engineer and Software Architect with 10+ years of experience designing distributed systems, cloud-native platforms and production AI solutions.</p>
+        <p>I architected mission-critical banking platforms for the Central Bank of Iran, serving 80M+ users, and delivered scalable microservices, LLM-powered applications and enterprise AI.</p>
+        <p>My core tools are Java, Python, Spring Boot, Kubernetes, machine learning, RAG and cloud-native architecture.</p>
+      </div>
+    </section>
 
-<section id="skills">
-  <h2>Technical skills</h2>
-  <div class="tablewrap">
-  <table>
-    <thead><tr><th>Language, framework, or tool</th><th>Past project</th><th>Evidence</th></tr></thead>
-    <tbody>
-      <tr><td>Python</td><td>ECG5000 Anomaly Detection (2025) and the recommender systems research behind my M.Sc. thesis (2016 to 2018).</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>TensorFlow</td><td>Deep learning recommender models for my thesis, and an unsupervised autoencoder for ECG time-series anomaly detection.</td><td><a href="https://ieeexplore.ieee.org/document/8336633">IEEE paper</a>, <a href="https://github.com/imanirajian">GitHub</a></td></tr>
-      <tr><td>PyTorch, scikit-learn</td><td>Freelance machine learning work on anomaly detection, NLP, and predictive analytics. Client code is private, so only described here.</td><td>Private client work</td></tr>
-      <tr><td>LangChain, Spring AI, OpenAI API</td><td>Generative AI Assistant: an enterprise RAG platform over vector databases. Also agentic AI workflows in freelance projects.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Java, Spring Boot</td><td>Exchange Rates Aggregator Microservice (Java 21, Spring Boot 3.4.6) with Resilience4j fault tolerance, Redis caching, and Docker.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>GeoPandas, GeoViews</td><td>Geospatial City Visualization (2025): interactive spatial data processing and exploratory analysis.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Git, CI/CD, Docker, JUnit 5</td><td>Established CI/CD and automated testing standards at ISC, automating over 90% of deployments. Same practices in my open-source projects.</td><td><a href="https://github.com/imanirajian">GitHub</a>, ISC work is proprietary</td></tr>
-      <tr><td>Kafka, Prometheus, OpenTelemetry</td><td>Event-driven processing and observability on ISC banking platforms. Proprietary, so described only.</td><td>Proprietary work</td></tr>
-    </tbody>
-  </table>
+    <section class="sec" id="impact" aria-labelledby="h-impact">
+      <h2 id="h-impact">Impact</h2>
+      <ul class="impact">
+        <li><b>80M+</b><span>customers served by banking platforms I architected for the Central Bank of Iran</span></li>
+        <li><b>−70%</b><span>deployment time after modernizing Java EE and JSF systems into microservices</span></li>
+        <li><b>−80%</b><span>document discovery time with an enterprise RAG assistant</span></li>
+        <li><b>−35%</b><span>API latency, with MTTR down 50%, through caching, Kafka and observability</span></li>
+        <li><b>90%+</b><span>of deployments automated, with deployment failures down 40%</span></li>
+        <li><b>+40%</b><span>faster engineering delivery from shared enterprise platform capabilities</span></li>
+      </ul>
+    </section>
+
+    <section class="sec" id="experience" aria-labelledby="h-exp">
+      <h2 id="h-exp">Experience</h2>
+      <div>
+        <article class="job">
+          <div class="when">Jul 2015 – Present</div>
+          <div>
+            <h3>Senior Software Architect and AI Engineer</h3>
+            <p class="org">Informatics Services Corporation (ISC) · <a href="http://www.isc.co.ir/" rel="noopener">isc.co.ir</a></p>
+            <ul>
+              <li><strong>Banking platforms for 80M+ customers</strong><span>Architected mission-critical, cloud-native platforms for the Central Bank of Iran. I defined the distributed architecture, service boundaries, API governance and enterprise security standards that keep them scalable, resilient and maintainable.</span></li>
+              <li><strong>Deployment time down 70%, release complexity down 60%</strong><span>Led the modernization of large Java EE and JSF banking systems into Java 21 Spring Boot microservices and Angular microfrontends, using Domain-Driven Design, Hexagonal Architecture and Module Federation.</span></li>
+              <li><strong>Document discovery time down 80%</strong><span>Designed and built enterprise generative AI for knowledge management with Spring AI, LangChain, OpenAI APIs, LLMs, vector databases and retrieval-augmented generation.</span></li>
+              <li><strong>Engineering delivery 40% faster</strong><span>Built reusable platform capabilities for several teams: shared libraries, integration frameworks, authentication and authorization services, secure service-to-service communication, REST API standards and external banking integrations.</span></li>
+              <li><strong>API latency down 35%, MTTR down 50%</strong><span>Scaled the platform with distributed caching, Apache Kafka event-driven processing and resilience patterns. Added observability with Prometheus, Grafana, Micrometer, OpenTelemetry, distributed tracing, centralized logging, health monitoring and proactive alerting.</span></li>
+              <li><strong>Over 90% of deployments automated, failures down 40%</strong><span>Established enterprise CI/CD with GitHub Actions, GitLab CI/CD, Docker, Kubernetes, Terraform and Ansible. Set testing standards with JUnit 5, Mockito, Testcontainers, and integration and performance tests.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="when">Jan 2016 – Present</div>
+          <div>
+            <h3>Freelance Machine Learning Engineer and AI Consultant</h3>
+            <p class="org">Independent</p>
+            <ul>
+              <li><strong>Models above 90% accuracy</strong><span>Delivered production machine learning for anomaly detection, recommender systems, natural language processing and predictive analytics with Python, TensorFlow, PyTorch and scikit-learn.</span></li>
+              <li><strong>Model delivery about 40% faster</strong><span>Built reusable end-to-end ML pipelines covering data engineering, feature engineering, training, evaluation, visualization and deployment.</span></li>
+              <li><strong>Semantic retrieval time down about 75%</strong><span>Engineered enterprise generative AI applications with Spring AI, LangChain, OpenAI APIs, vector databases, LLMs, RAG and agentic AI workflows.</span></li>
+              <li><strong>Consulting and mentoring</strong><span>Coached engineering teams on software engineering, AI, Java, Spring Boot, machine learning, software architecture and MLOps, helping them adopt cloud-native and AI-driven practices.</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="when">Sep 2018 – Jun 2019</div>
+          <div>
+            <h3>Instructor, C++ Programming and Object-Oriented Design</h3>
+            <p class="org">University of Tehran</p>
+            <ul>
+              <li><strong>80+ undergraduate students</strong><span>Designed the lectures, laboratories and programming assignments, and mentored students in software engineering fundamentals.</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="sec" id="projects" aria-labelledby="h-proj">
+      <h2 id="h-proj">Projects</h2>
+      <ul class="projects">
+        <li>
+          <h3>Generative AI Assistant <small>2024–2025</small></h3>
+          <div class="stack">Spring AI, LangChain, OpenAI APIs, RAG</div>
+          <p>An enterprise retrieval-augmented generation platform that cut document discovery time by about 80%, built on vector databases and large language models.</p>
+        </li>
+        <li>
+          <h3>Exchange Rates Aggregator Microservice <small>2025</small></h3>
+          <div class="stack">Java 21, Spring Boot 3.4.6, Redis, Resilience4j, Docker</div>
+          <p>A resilient exchange-rate platform that combines several external providers, with fault tolerance, caching, observability and automated CI/CD.</p>
+        </li>
+        <li>
+          <h3>ECG5000 Anomaly Detection <small>2025</small></h3>
+          <div class="stack">Python, TensorFlow</div>
+          <p>An unsupervised autoencoder for ECG anomaly detection that reaches over 95% reconstruction accuracy, with end-to-end time-series modeling and evaluation.</p>
+        </li>
+        <li>
+          <h3>Geospatial City Visualization <small>2025</small></h3>
+          <div class="stack">Python, GeoPandas, GeoViews</div>
+          <p>An interactive geospatial visualization platform for spatial data processing and exploratory data analysis.</p>
+        </li>
+        <li>
+          <h3>Deep Learning for Recommender Systems <small>2016–2018</small></h3>
+          <div class="stack">Python, TensorFlow</div>
+          <p>Deep learning recommenders for movies and applications on public datasets. This work became my M.Sc. thesis and an IEEE publication, and covers the full machine learning pipeline.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec" id="skills" aria-labelledby="h-skills">
+      <h2 id="h-skills">Skills</h2>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd><span>Java</span><span>Python</span><span>TypeScript</span><span>SQL</span><span>C++</span><span>Shell</span></dd></div>
+        <div><dt>AI and ML</dt><dd><span>LLMs</span><span>RAG</span><span>Spring AI</span><span>LangChain</span><span>OpenAI API</span><span>TensorFlow</span><span>PyTorch</span><span>NLP</span></dd></div>
+        <div><dt>Backend</dt><dd><span>Spring Boot</span><span>Spring Cloud</span><span>Microservices</span><span>Kafka</span><span>RabbitMQ</span><span>DDD</span><span>REST APIs</span></dd></div>
+        <div><dt>Cloud and DevOps</dt><dd><span>Docker</span><span>Kubernetes</span><span>Terraform</span><span>Ansible</span><span>GitHub Actions</span><span>GitLab CI/CD</span></dd></div>
+        <div><dt>Data and observability</dt><dd><span>Oracle</span><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span><span>Elasticsearch</span><span>Prometheus</span><span>Grafana</span><span>OpenTelemetry</span></dd></div>
+        <div><dt>Architecture</dt><dd><span>Distributed systems</span><span>Cloud-native architecture</span><span>Clean Architecture</span><span>API design</span><span>Resilience patterns</span></dd></div>
+      </dl>
+    </section>
+
+    <section class="sec" id="education" aria-labelledby="h-edu">
+      <h2 id="h-edu">Education</h2>
+      <ul class="entries">
+        <li>
+          <h3>M.Sc. Computer Engineering, Algorithms and Computation</h3>
+          <div class="row"><span>University of Tehran · Tehran, Iran</span><span>2015–2018</span></div>
+          <p>Thesis: <em>Deep Learning for Recommender Systems</em>. GPA 19.31/20.00. <span class="rank">Ranked 1st in the graduating class.</span></p>
+        </li>
+        <li>
+          <h3>B.Sc. Computer Engineering, Software Engineering</h3>
+          <div class="row"><span>Shahid Rajaee Teacher Training University · Tehran, Iran</span><span>2013–2015</span></div>
+          <p>GPA 19.37/20.00. <span class="rank">Ranked 1st among 45 students.</span></p>
+        </li>
+        <li>
+          <h3>Associate Degree, Computer Engineering, Software Engineering</h3>
+          <div class="row"><span>Shamsipour Technical and Vocational College · Tehran, Iran</span><span>2011–2013</span></div>
+          <p>GPA 16.86/20.00. Graduated in the top 10% of the class.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="sec" id="research" aria-labelledby="h-res">
+      <h2 id="h-res">Research and recognition</h2>
+      <div class="stacked">
+        <div>
+          <h3>Publications</h3>
+          <ul class="plain">
+            <li><a href="https://ieeexplore.ieee.org/document/8336633" rel="noopener">DeepMovRS: A Unified Framework for Deep Learning-Based Movie Recommender Systems</a><small>IEEE conference publication, 2018</small></li>
+            <li><a href="https://www.civilica.com/Paper-CSCG02-CSCG02_009.html" rel="noopener">Deep Learning for Recommender Systems</a><small>Proceedings of the University of Guilan Conference, via Civilica, 2017</small></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Achievements</h3>
+          <ul class="plain">
+            <li>Finalist in three national data science competitions hosted by Quera in 2021<small><a href="https://quera.ir/contest/assignments/21631/scoreboard" rel="noopener">CodeCUP-5</a> · <a href="https://quera.ir/contest/assignments/24489/scoreboard" rel="noopener">Mofid Securities</a> · <a href="https://quera.ir/contest/assignments/28792/scoreboard" rel="noopener">QueraConnect Football Data</a></small></li>
+            <li>Ranked 1st in both the M.Sc. and B.Sc. Computer Engineering programs</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Certifications</h3>
+          <ul class="plain">
+            <li>Deep Learning Specialization<small>DeepLearning.AI (Andrew Ng)</small></li>
+            <li>Machine Learning with Python<small>IBM</small></li>
+            <li>CS231n: Convolutional Neural Networks for Visual Recognition<small>Stanford University</small></li>
+            <li>LPIC-1 Linux Administrator<small>Fanavaran Anisa</small></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" id="open-source" aria-labelledby="h-os">
+      <h2 id="h-os">Open source</h2>
+      <div class="measure">
+        <p>I maintain public projects on <a href="https://github.com/imanirajian" rel="noopener">GitHub</a> that cover enterprise Spring Boot microservices, distributed systems, AI applications, DevOps automation and data science.</p>
+        <p>Each one follows the practices I use at work: clean architecture, automated testing, Docker, CI/CD, observability and clear documentation.</p>
+        <p>Languages: English (professional working proficiency), Persian (native).</p>
+      </div>
+    </section>
   </div>
-</section>
-
-<section id="fit">
-  <h2>Experience and fit</h2>
-  <div class="tablewrap">
-  <table>
-    <thead><tr><th>Requirement or research activity</th><th>Experience and contribution</th><th>Evidence</th></tr></thead>
-    <tbody>
-      <tr><td>Master's degree in a related field</td><td>M.Sc. in Computer Engineering at the University of Tehran, ranked 1st, with a thesis on deep learning for recommender systems.</td><td><a href="https://ieeexplore.ieee.org/document/8336633">IEEE paper</a></td></tr>
-      <tr><td>Programming and software prototypes</td><td>Built ML pipelines, LLM applications, and microservices in industry and freelance work, plus the personal projects listed below.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Software engineering and ML workflows</td><td>Established CI/CD and testing standards at ISC. As a freelancer I built reusable pipelines covering training, evaluation, and deployment.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Agentic AI and LLMs</td><td>Engineered LLM applications with RAG and agentic AI workflows using Spring AI, LangChain, and OpenAI APIs. Industry applications, not yet research.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Recommender systems</td><td>Designed deep learning recommenders for movies and applications for my thesis, published as DeepMovRS at an IEEE conference.</td><td><a href="https://ieeexplore.ieee.org/document/8336633">IEEE paper</a></td></tr>
-      <tr><td>Learning from sensor-like time series</td><td>Implemented an autoencoder for ECG anomaly detection with over 95% reconstruction accuracy. I have no experience with building or structural sensor data.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Formulating questions, designing and evaluating experiments</td><td>Thesis and two publications involved designing models and evaluating them on public datasets.</td><td><a href="https://www.civilica.com/Paper-CSCG02-CSCG02_009.html">Civilica paper</a>, <a href="https://ieeexplore.ieee.org/document/8336633">IEEE paper</a></td></tr>
-      <tr><td>Collaboration across teams</td><td>Designed shared platform capabilities used by multiple ISC development teams, and mentored engineering teams as a consultant.</td><td>Proprietary work</td></tr>
-      <tr><td>Reinforcement learning, knowledge graphs, explainable AI</td><td>No prior experience. I would learn these through the project and the TU Delft Graduate School programme.</td><td>Not applicable</td></tr>
-      <tr><td>Physics-based simulation, smart building automation, hardware-software integration</td><td>No prior experience.</td><td>Not applicable</td></tr>
-    </tbody>
-  </table>
-  </div>
-</section>
-
-<section id="work">
-  <h2>Selected work and code</h2>
-  <div class="tablewrap">
-  <table>
-    <thead><tr><th>Project or publication</th><th>Individual contribution</th><th>Link to work or code</th></tr></thead>
-    <tbody>
-      <tr><td>DeepMovRS: A Unified Framework for Deep Learning-Based Movie Recommender Systems (IEEE, 2018)</td><td>Deep learning movie recommendation framework from my M.Sc. research. I designed the recommender models.</td><td><a href="https://ieeexplore.ieee.org/document/8336633">IEEE Xplore</a></td></tr>
-      <tr><td>Deep Learning for Recommender Systems (University of Guilan Conference, 2017; M.Sc. thesis)</td><td>Designed deep learning recommenders for movies and applications on public datasets. Covered data preparation through evaluation.</td><td><a href="https://www.civilica.com/Paper-CSCG02-CSCG02_009.html">Civilica</a></td></tr>
-      <tr><td>ECG5000 Anomaly Detection (2025)</td><td>Implemented an unsupervised autoencoder for ECG anomaly detection with time-series modeling and evaluation, reaching over 95% reconstruction accuracy.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Generative AI Assistant (2024 to 2025)</td><td>Engineered an enterprise RAG platform for document discovery using Spring AI, LangChain, OpenAI APIs, and vector databases. Code is not public.</td><td>Described only</td></tr>
-      <tr><td>Exchange Rates Aggregator Microservice (2025)</td><td>Architected a resilient service integrating multiple external providers, with fault tolerance, caching, observability, and automated CI/CD.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-      <tr><td>Geospatial City Visualization (2025)</td><td>Built an interactive geospatial visualization with GeoPandas and GeoViews for spatial data processing and exploratory analysis.</td><td><a href="https://github.com/imanirajian">GitHub profile</a></td></tr>
-    </tbody>
-  </table>
-  </div>
-</section>
-
-<p class="note">Last updated December 2026.</p>
 </main>
+
+<footer id="contact">
+  <div class="wrap contact">
+    <h2>Let’s build something that scales.</h2>
+    <ul class="links">
+      <li><a class="btn primary" href="mailto:iman.irajian@gmail.com">iman.irajian@gmail.com</a></li>
+      <li><a class="btn" href="https://github.com/imanirajian" rel="noopener">github.com/imanirajian</a></li>
+      <li><a class="btn" href="https://linkedin.com/in/imanirajian" rel="noopener">linkedin.com/in/imanirajian</a></li>
+    </ul>
+    <small>© Iman Irajian</small>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var canvas = document.getElementById('trace');
+    if (!canvas || !canvas.getContext) return;
+    var ctx = canvas.getContext('2d');
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var W = 0, H = 0, running = false, visible = true, last = 0, offset = 0;
+    var BEATS = 5.5;
+
+    function size() {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      var r = canvas.getBoundingClientRect();
+      W = r.width; H = r.height;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function g(x, m, w, a) { var d = x - m; return a * Math.exp(-(d * d) / (2 * w * w)); }
+    function normal(p) { return g(p, .18, .035, .14) + g(p, .355, .012, -.12) + g(p, .385, .014, 1) + g(p, .42, .016, -.22) + g(p, .66, .055, .28); }
+    function ectopic(p) { return g(p, .3, .07, .5) + g(p, .47, .06, -.85) + g(p, .75, .09, -.3); }
+    function anomalous(b) { return ((b % 8) + 8) % 8 === 5; }
+    function noise(u) { return (Math.sin(u * 91.7) + Math.sin(u * 37.3 + 1)) * .006; }
+
+    function draw() {
+      ctx.clearRect(0, 0, W, H);
+      var mid = H * 0.62, amp = H * 0.46, step = 2;
+
+      // faint baseline
+      ctx.strokeStyle = 'rgba(147,160,188,.14)';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(0, mid); ctx.lineTo(W, mid); ctx.stroke();
+
+      var ins = [], res = [], marks = [];
+      for (var x = 0; x <= W; x += step) {
+        var u = (x / W) * BEATS + offset;
+        var b = Math.floor(u), p = u - b;
+        var yRe = mid - amp * normal(p);
+        var an = anomalous(b);
+        var yIn = mid - amp * ((an ? ectopic(p) : normal(p)) + noise(u));
+        ins.push(yIn); res.push(yRe);
+        if (an && Math.abs(yIn - yRe) > 3) {
+          ctx.fillStyle = 'rgba(255,184,107,.28)';
+          ctx.fillRect(x, Math.min(yIn, yRe), step, Math.abs(yIn - yRe));
+        }
+        if (an && Math.abs(p - .47) < step / W * BEATS / 2 + .001) marks.push(x);
+      }
+
+      // reconstruction
+      ctx.setLineDash([5, 5]);
+      ctx.strokeStyle = 'rgba(143,168,255,.85)';
+      ctx.lineWidth = 1.6;
+      ctx.beginPath();
+      res.forEach(function (y, i) { i ? ctx.lineTo(i * step, y) : ctx.moveTo(0, y); });
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // input
+      ctx.strokeStyle = '#e8ecf6';
+      ctx.lineWidth = 2;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ins.forEach(function (y, i) { i ? ctx.lineTo(i * step, y) : ctx.moveTo(0, y); });
+      ctx.stroke();
+
+      // anomaly labels
+      ctx.font = '500 13px "IBM Plex Sans", system-ui, sans-serif';
+      ctx.fillStyle = '#ffb86b';
+      ctx.textAlign = 'center';
+      marks.forEach(function (x) {
+        if (x > 70 && x < W - 70) ctx.fillText('anomaly', x, H - 12);
+      });
+    }
+
+    function frame(t) {
+      if (!running) return;
+      var dt = last ? Math.min((t - last) / 1000, .1) : 0;
+      last = t;
+      offset += dt * 0.42;
+      draw();
+      requestAnimationFrame(frame);
+    }
+    function start() { if (reduce || running || !visible || document.hidden) return; running = true; last = 0; requestAnimationFrame(frame); }
+    function stop() { running = false; }
+
+    size();
+    offset = 3.1; // a still frame that already shows one anomaly
+    draw();
+    window.addEventListener('resize', function () { size(); draw(); });
+    document.addEventListener('visibilitychange', function () { document.hidden ? stop() : start(); });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; visible ? start() : stop(); }).observe(canvas);
+    }
+    start();
+  })();
+</script>
 </body>
 </html>
